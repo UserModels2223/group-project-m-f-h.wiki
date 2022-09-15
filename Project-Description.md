@@ -1,2 +1,3 @@
-Put project description  
-test
+Project description:  
+We intend to research the effect of adding audio stimuli to the typical visual only stimuli found in adaptive-fact-learning approaches such as slim-stampen has a positive effect on fact-retrieval.  
+Our hypothesis is that it has a postive effect. This is based on the paper by ...
