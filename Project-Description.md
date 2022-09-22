@@ -12,5 +12,5 @@ The Impact of Visual, Auditory, and Kinesthetic Learning Styles on Economics Edu
 
 ### Updated project description: 
 After receiving feedback from the professor as well as other students, we made the following changes to our project: 
-We will use a language that our test subjects will be unfamiliar with (either Swahili or some Scandinavian language).
+We will use a language that our test subjects are likely to be unfamiliar with. 
 We also change the experiment from showing either only visual or visual + audio stimuli. Instead we will present the user with a mix of the two, and then while a model of the user is created based on the same conditions as default slimstampen, the system will learn whether or not the user benefits from having audio + visual stimuli, or just the visual stimuli. If the user does a better job remembering facts that were presented in both visual + audio format, new words will also be introduced and tested in this format.
