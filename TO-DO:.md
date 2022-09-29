@@ -10,5 +10,5 @@
 * Back-end:
 > * spacing model slimstampen 
 > * begin 50/50, learn what the user is better at in learning (Audio vs. visual)
-> * How to save the results. We need to include the variable if it was audio or not
+> * How to save the results? (this does not work atm). We need to include the variable if it was audio or not
 
