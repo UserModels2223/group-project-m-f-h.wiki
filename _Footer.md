@@ -5,4 +5,6 @@ A group of (roughly) 10 test subjects will study Portuguese using our adaptation
 
 While they are repeating words and learning new words, the system keeps track of what condition elicits the best performance from the particular user, and after 5 minutes of studying it will start increasing the chance of one of the two conditions based on this. Then for the remaining 5 minutes the user will continue to use the system which will continue to update the chance for either condition based on performance of the user.
 
+Participants will be placed in a quiet room and will wear a headset to hear the audio files.
+
 Before they use SlimStampen, we require the participants to fill in a questionnaire in which we ask some questions about them such as what languages they are proficient in or familiar with to see if this might impact the results. The questionnaire can be found in this Wiki.
