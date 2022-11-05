@@ -9,14 +9,17 @@ An example of the flashcard system can be seen here:
 
 ![afbeelding](https://user-images.githubusercontent.com/49727212/200126793-f90c67c3-7f70-4941-949c-3a34c59964c1.png)
 
-
 Here the word sangue and its translation are given as the word is presented for the first time. Afterwards, is the word sangue is presented again, the translation will not be given. However, the audio file will still play.
 
-Participants will be placed in a quiet room and will wear a headset to hear the audio files.
 
-Before they use SlimStampen, we require the participants to fill in a questionnaire in which we ask some questions about them such as what languages they are proficient in or familiar with to see if this might impact the results. The questionnaire can be found in this Wiki.
-
-Google form:
-https://docs.google.com/forms/d/e/1FAIpQLSecXP6ctqvDo0f-10vZS61Z15v01hR34tUWBtgwxj0B4CQNDQ/viewform
 
 ### Testing
+We plan to gather around ten participants to perform our experiment. They will be around the age of 20-30 and mostly Dutch.
+
+Participants will be placed in a quiet room behind a laptop running our system through OpenSesame and will wear a headset to hear the audio files.
+The total duration of the experiment will be around ten minutes.
+
+Before they use SlimStampen, we require the participants to fill in a questionnaire in which we ask some questions about them such as what languages they are proficient in or familiar with to see if this might impact the results. The questionnaire can be found below.
+
+### Google form:
+https://docs.google.com/forms/d/e/1FAIpQLSecXP6ctqvDo0f-10vZS61Z15v01hR34tUWBtgwxj0B4CQNDQ/viewform
