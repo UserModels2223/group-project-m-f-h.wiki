@@ -7,7 +7,8 @@ While they are repeating words and learning new words, the system keeps track of
 
 An example of the flashcard system can be seen here: 
 
-![afbeelding](https://user-images.githubusercontent.com/49727212/200125836-866e834c-2abb-4abd-be80-ff6e139ceb08.png)
+![afbeelding](https://user-images.githubusercontent.com/49727212/200126793-f90c67c3-7f70-4941-949c-3a34c59964c1.png)
+
 
 Here the word sangue and its translation are given as the word is presented for the first time. Afterwards, is the word sangue is presented again, the translation will not be given. However, the audio file will still play.
 
